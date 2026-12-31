@@ -1,0 +1,14 @@
+# on hourly ladders (rec)
+families = ["hourly"]
+enter_from_s = 3300
+enter_to_s = 120
+window_ms = 2000
+min_qty = 20.0
+min_move = 0.02
+confirm = false
+confirm_ms = 3000
+confirm_dp = 0.01
+max_px = 0.90
+hold_s = 30
+cooldown_s = 60
+qty = 1.0

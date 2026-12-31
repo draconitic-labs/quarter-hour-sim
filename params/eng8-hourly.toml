@@ -1,0 +1,15 @@
+# Turn detector 8 on the harvest executor, hourly markets
+families = ["hourly", "range"]
+qty = 1.0
+eps = 0.05
+fallback_s = 3.0
+budget = 2.0
+taper_s = 60.0
+endgame_s = 30.0
+lock_p = 0.985
+max_lag_ms = 1500
+step_s = 5.0
+horizon_s = 120.0
+forget = 0.995
+t_m_init = 120.0
+maker_cost = 0.01

@@ -1,0 +1,13 @@
+# late: 15 -> 3 min before close (harvest only has ladders then)
+families = ["hourly"]
+enter_from_s = 900
+enter_to_s = 180
+recheck_s = 10
+min_p = 0.99
+max_px = 0.98
+buffer = 0.0
+maker = true
+taker = false
+max_open = 3
+exit_p = 0.97
+qty = 1.0

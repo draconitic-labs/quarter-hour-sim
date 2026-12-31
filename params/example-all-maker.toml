@@ -1,0 +1,3 @@
+families = ["15m", "hourly", "range"]
+maker = true
+window_s = 300

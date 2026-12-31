@@ -1,0 +1,20 @@
+# itm S8-spot (condition follower)
+coins = ["BTC", "ETH", "SOL", "XRP", "DOGE", "BNB", "HYPE", "NEAR", "ZEC"]
+price_src = ["spot"]
+avg = ["window"]
+entry = ["taker"]
+exit_rule = ["either"]
+entry_z = 0.0
+entry_avg_z = 0.0
+exit_z = 0.0
+exit_avg_z = 0.0
+min_elapsed_s = 30
+last_entry_s = 180
+flatten_s = 60
+min_px = 0.05
+max_px = 0.90
+cooldown_s = 10
+max_entries = 5
+confirm_s = 0
+qty = 1.0
+sides = ["both"]

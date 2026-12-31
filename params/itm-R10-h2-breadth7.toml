@@ -1,0 +1,21 @@
+# itm R10-h2-breadth7 (condition follower; from R2-hyst2maker)
+coins = ["BTC", "ETH", "SOL", "XRP", "DOGE", "BNB", "HYPE", "NEAR", "ZEC"]
+price_src = ["cf"]
+avg = ["window"]
+entry = ["maker"]
+exit_rule = ["either"]
+entry_z = 2.0
+entry_avg_z = 1.0
+exit_z = 0.0
+exit_avg_z = 0.0
+min_elapsed_s = 30
+last_entry_s = 180
+flatten_s = 60
+min_px = 0.05
+max_px = 0.90
+cooldown_s = 10
+max_entries = 5
+confirm_s = 0
+qty = 1.0
+sides = ["both"]
+breadth_min = 7

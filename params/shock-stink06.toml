@@ -1,0 +1,12 @@
+# stink: depth 0.06
+families = ["15m"]
+mode = ["stink"]
+enter_from_s = 600
+enter_to_s = 2
+p_min = 0.70
+shock_edge = 0.08
+stink_depth = 0.06
+take_profit = 0.0
+max_px = 0.95
+requote_s = 2
+qty = 1.0

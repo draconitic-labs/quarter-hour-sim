@@ -1,0 +1,11 @@
+# rest at p - 0.02 in the first 60 s
+families = ["15m"]
+window_s = 60
+mode = ["maker"]
+edge = 0.03
+margin = 0.02
+p_min = 0.55
+p_max = 0.95
+max_px = 0.90
+hold_s = 0
+qty = 1.0

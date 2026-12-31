@@ -1,0 +1,13 @@
+# buy cheap tails (model p >= ask + 0.03, ask <= 0.10)
+families = ["hourly"]
+direction = ["buy"]
+taker = true
+enter_from_s = 3300
+enter_to_s = 900
+recheck_s = 15
+p_tail = 0.02
+min_price = 0.04
+edge = 0.03
+max_price = 0.10
+max_open = 4
+qty = 1.0

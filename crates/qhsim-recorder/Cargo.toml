@@ -1,0 +1,23 @@
+[package]
+name = "qhsim-recorder"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Read-only Kalshi crypto recorder for the qhsim simulator: 15m + hourly books/trades, CF, spot, queue positions"
+
+[dependencies]
+qhsim-core = { path = "../qhsim-core" }
+anyhow = "1"
+base64 = "0.22"
+fs2 = "0.4"
+futures-util = "0.3"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rsa = { version = "0.9", features = ["pem", "sha2"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = { version = "0.27", features = ["rustls-tls-webpki-roots"] }
+toml = "0.8"
+zstd = "0.13"

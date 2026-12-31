@@ -1,0 +1,34 @@
+# qhsim-recorder. Use a read-only API key: the recorder has no order endpoint.
+# The JSON file holds {"key_id": "..."}; the PEM file is the private key Kalshi gave you.
+
+rest_base_url = "https://external-api.kalshi.com/trade-api/v2"
+ws_url = "wss://external-api-ws.kalshi.com/trade-api/ws/v2"
+key_id_json = "~/.config/qhsim/key-id.json"
+private_key_pem = "~/.config/qhsim/private-key.pem"
+
+out_dir = "~/.local/share/qhsim/raw/recorder"
+
+series = [
+  # 15-minute up/down and the two 15-minute cross-coin families
+  "KXBTC15M", "KXETH15M", "KXSOL15M", "KXXRP15M", "KXDOGE15M", "KXBNB15M", "KXHYPE15M",
+  "KXNEAR15M", "KXZEC15M", "KXADA15M", "KXBCH15M", "KXTON15M", "KXCRYPTOLEAD15M", "KXCRYPTOCOMP15M",
+  # hourly directional ladders ("above K")
+  "KXBTCD", "KXETHD", "KXSOLD", "KXXRPD", "KXDOGED", "KXBNBD", "KXHYPED",
+  "KXNEARD", "KXNEARH", "KXZECD", "KXZECH", "KXTOND", "KXTONH",
+  # hourly range ladders ("between A and B", plus their tail markets)
+  "KXBTC", "KXETH", "KXSOL", "KXSOLE", "KXXRP", "KXRIPPLE", "KXDOGE", "KXBNB", "KXHYPE",
+  "KXNEAR", "KXZEC", "KXTON",
+]
+
+horizon_minutes = 70
+chunk_size = 200
+active_poll_seconds = 30
+idle_poll_seconds = 180
+rest_spacing_ms = 600
+
+coinbase_products = ["BTC-USD", "ETH-USD", "SOL-USD", "XRP-USD", "DOGE-USD", "BNB-USD", "HYPE-USD",
+                     "NEAR-USD", "ZEC-USD", "ADA-USD", "BCH-USD", "TON-USD"]
+kraken_symbols = ["BTC/USD", "ETH/USD", "SOL/USD", "XRP/USD", "DOGE/USD", "HYPE/USD",
+                  "NEAR/USD", "ZEC/USD", "ADA/USD", "BCH/USD", "TON/USD"]
+
+queue_poll_ms = 500

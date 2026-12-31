@@ -1,0 +1,10 @@
+# 15m vs directional ladder only (harvest has both from :45)
+families = ["15m", "hourly"]
+dominance = true
+synthetic = true
+partition = true
+min_profit = 0.005
+qty = 1.0
+scan_ms = 100
+repeat_ms = 60000
+max_boxes = 1000

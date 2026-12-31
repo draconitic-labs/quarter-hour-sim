@@ -1,0 +1,12 @@
+# hold to settlement, 5 contracts per entry (capacity)
+families = ["15m"]
+venue = ["both"]
+enter_from_s = 600
+enter_to_s = 2
+min_dp = 0.05
+edge = 0.03
+max_px = 0.95
+hold_s = 0
+cooldown_s = 30
+max_spot_age_ms = 3000
+qty = 5.0

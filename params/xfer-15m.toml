@@ -1,0 +1,13 @@
+# 15m market priced off the hourly ladder (harvest: 4 strikes from :45)
+quote_families = ["15m"]
+enter_from_s = 900
+enter_to_s = 30
+margin = 0.02
+skew = 0.01
+max_inv = 3.0
+max_spread = 0.04
+p_lo = 0.05
+p_hi = 0.95
+requote_s = 2
+one_sided = false
+qty = 1.0

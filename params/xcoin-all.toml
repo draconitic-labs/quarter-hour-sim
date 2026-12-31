@@ -1,0 +1,13 @@
+# on every family (rec)
+families = ["15m", "hourly", "range"]
+enter_from_s = 840
+enter_to_s = 2
+lead_ms = 2000
+min_move = 0.0005
+beta = 1.0
+done_frac = 0.5
+edge = 0.03
+max_px = 0.95
+hold_s = 20
+cooldown_s = 30
+qty = 1.0

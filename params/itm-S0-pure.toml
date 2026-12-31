@@ -1,0 +1,20 @@
+# itm S0-pure (condition follower): the plain rule: YES only, no entry cap, no cooldown, no start delay, no price band
+coins = ["BTC", "ETH", "SOL", "XRP", "DOGE", "BNB", "HYPE", "NEAR", "ZEC"]
+price_src = ["cf"]
+avg = ["window"]
+entry = ["taker"]
+exit_rule = ["either"]
+entry_z = 0.0
+entry_avg_z = 0.0
+exit_z = 0.0
+exit_avg_z = 0.0
+min_elapsed_s = 0
+last_entry_s = 180
+flatten_s = 60
+min_px = 0.001
+max_px = 0.999
+cooldown_s = 0
+max_entries = 100000
+confirm_s = 0
+qty = 1.0
+sides = ["yes"]

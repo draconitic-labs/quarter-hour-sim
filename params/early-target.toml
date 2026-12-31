@@ -1,0 +1,12 @@
+# rest exactly at the target (may improve the best bid)
+families = ["15m"]
+enter_from_s = 600
+enter_to_s = 120
+p_min = 0.60
+p_max = 0.97
+margin = 0.03
+placement = ["target"]
+requote_s = 5
+requote_ticks = 2
+stop_p = 0.0
+qty = 1.0

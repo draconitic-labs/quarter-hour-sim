@@ -1,0 +1,10 @@
+# dominance pairs only (monotonicity, duplicates, 15m-vs-ladder box)
+families = ["15m", "hourly", "range"]
+dominance = true
+synthetic = false
+partition = false
+min_profit = 0.005
+qty = 1.0
+scan_ms = 100
+repeat_ms = 60000
+max_boxes = 1000

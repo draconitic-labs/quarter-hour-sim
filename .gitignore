@@ -1,0 +1,4 @@
+/target
+/store
+*.pem
+key-id.json

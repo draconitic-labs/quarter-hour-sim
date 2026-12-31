@@ -1,0 +1,16 @@
+# 15-minute reversal at open, TAKER at the ask (isolates the signal from maker execution)
+families = ["15m"]
+horizon = ["window"]
+sign = -1.0
+lookback_s = 900
+min_sigmas = 2.0
+taker = true
+enter_from_s = 840
+enter_to_s = 120
+open_delay_s = 10
+p_lo = 0.30
+p_hi = 0.70
+hold_s = 60
+cooldown_s = 120
+min_abs_ret = 0.0
+qty = 1.0

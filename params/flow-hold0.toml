@@ -1,0 +1,14 @@
+# hold to settlement
+families = ["15m"]
+enter_from_s = 840
+enter_to_s = 90
+window_ms = 2000
+min_qty = 20.0
+min_move = 0.02
+confirm = false
+confirm_ms = 3000
+confirm_dp = 0.01
+max_px = 0.90
+hold_s = 0
+cooldown_s = 60
+qty = 1.0

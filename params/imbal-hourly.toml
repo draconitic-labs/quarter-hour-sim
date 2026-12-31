@@ -1,0 +1,14 @@
+# on hourly ladders (rec)
+families = ["hourly"]
+enter_from_s = 3300
+enter_to_s = 90
+levels = 1
+theta = 0.7
+p_lo = 0.15
+p_hi = 0.85
+max_spread = 0.03
+hold_s = 20
+cooldown_s = 60
+with_model = false
+model_tol = 0.03
+qty = 1.0

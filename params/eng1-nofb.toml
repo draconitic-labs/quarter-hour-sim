@@ -1,0 +1,13 @@
+# Turn detector 1 on the harvest executor, 15m markets, DIAGNOSTIC: no taker fallback (flips are resting maker exits only)
+families = ["15m"]
+qty = 1.0
+eps = 0.05
+fallback_s = 1000000000.0
+budget = 2.0
+taper_s = 60.0
+endgame_s = 30.0
+lock_p = 0.985
+max_lag_ms = 1500
+grid = ["0.05", "0.1", "0.2", "0.4"]
+leg_s = 180.0
+cost_flip = 0.005

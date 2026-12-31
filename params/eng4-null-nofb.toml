@@ -1,0 +1,16 @@
+# Turn detector 4 on the harvest executor, 15m markets, SHUFFLED-INCREMENT NULL, DIAGNOSTIC: no taker fallback
+families = ["15m"]
+qty = 1.0
+eps = 0.05
+fallback_s = 1000000000.0
+budget = 2.0
+taper_s = 60.0
+endgame_s = 30.0
+lock_p = 0.985
+max_lag_ms = 1500
+nu = 0.5
+lr = 0.01
+theta_i = 0.3
+cost_flip = 0.005
+null_shuffle = true
+null_seed = 7

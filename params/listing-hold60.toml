@@ -1,0 +1,11 @@
+# take, then sell back after 60 s (captures the repricing only)
+families = ["15m"]
+window_s = 60
+mode = ["taker"]
+edge = 0.03
+margin = 0.02
+p_min = 0.55
+p_max = 0.95
+max_px = 0.90
+hold_s = 60
+qty = 1.0

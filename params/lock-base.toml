@@ -1,0 +1,15 @@
+# baseline: the Harvest bot's Mode L shape (maker, blend w=0.7, min_p 0.99, cap 0.99)
+families = ["15m"]
+band_s = 120
+stop_s = 3
+min_p = 0.99
+buffer = 0.01
+maker_buffer = 0.005
+w = 0.7
+maker = true
+taker = false
+max_px = 0.99
+improve = false
+requote = false
+exit_p = 0.95
+qty = 1.0

@@ -1,0 +1,14 @@
+# cap 0.99 (improve to one tick under 1.00)
+families = ["hourly"]
+enter_from_s = 3300
+enter_to_s = 600
+recheck_s = 10
+min_p = 0.99
+
+buffer = 0.0
+maker = true
+taker = false
+max_open = 3
+exit_p = 0.97
+qty = 1.0
+max_px = 0.99

@@ -1,0 +1,3 @@
+families = ["hourly"]
+maker = true
+window_s = 300

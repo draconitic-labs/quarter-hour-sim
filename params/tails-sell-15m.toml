@@ -1,0 +1,13 @@
+# sell the unfavoured side in the last 2 min of 15m markets (counterparty to lock buyers)
+families = ["15m"]
+direction = ["sell"]
+taker = true
+enter_from_s = 120
+enter_to_s = 3
+recheck_s = 2
+p_tail = 0.03
+min_price = 0.02
+edge = 0.03
+max_price = 0.10
+max_open = 4
+qty = 1.0

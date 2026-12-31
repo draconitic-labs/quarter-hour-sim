@@ -1,0 +1,13 @@
+# tighter half-spread 0.02
+families = ["15m"]
+enter_from_s = 840
+enter_to_s = 60
+p_lo = 0.10
+p_hi = 0.90
+half_spread = 0.02
+skew = 0.01
+max_inv = 3.0
+requote_s = 2
+requote_ticks = 1
+flatten = false
+qty = 1.0

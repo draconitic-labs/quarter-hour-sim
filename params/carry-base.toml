@@ -1,0 +1,13 @@
+# baseline: hourly ladders, maker at the best bid capped at 0.98, p >= 0.99, 55 -> 10 min before close
+families = ["hourly"]
+enter_from_s = 3300
+enter_to_s = 600
+recheck_s = 10
+min_p = 0.99
+max_px = 0.98
+buffer = 0.0
+maker = true
+taker = false
+max_open = 3
+exit_p = 0.97
+qty = 1.0

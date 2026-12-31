@@ -1,0 +1,10 @@
+# baseline: dominance + range-vs-synthetic + partition checks, fire at >= 0.5 cent/contract after fees
+families = ["15m", "hourly", "range"]
+dominance = true
+synthetic = true
+partition = true
+min_profit = 0.005
+qty = 1.0
+scan_ms = 100
+repeat_ms = 60000
+max_boxes = 1000

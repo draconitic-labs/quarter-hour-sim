@@ -1,0 +1,17 @@
+[Unit]
+Description=qhsim-recorder: order books, trades and prices of the crypto markets
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=%h/.local/bin/qhsim-recorder run --config %h/.config/qhsim/recorder.toml
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/.local/share/qhsim
+
+[Install]
+WantedBy=default.target

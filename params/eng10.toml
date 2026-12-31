@@ -1,0 +1,16 @@
+# Turn detector 10 on the harvest executor, 15m markets
+families = ["15m"]
+qty = 1.0
+eps = 0.05
+fallback_s = 3.0
+budget = 2.0
+taper_s = 60.0
+endgame_s = 30.0
+lock_p = 0.985
+max_lag_ms = 1500
+c_sym = 0.3
+depth = 8
+deflate = 0.999
+eta = 0.1
+g_ref = 0.05
+cost_flip = 0.005

@@ -1,0 +1,15 @@
+# Turn detector 3 on the harvest executor, hourly markets, DIAGNOSTIC: no taker fallback
+families = ["hourly", "range"]
+qty = 1.0
+eps = 0.05
+fallback_s = 1000000000.0
+budget = 2.0
+taper_s = 60.0
+endgame_s = 30.0
+lock_p = 0.985
+max_lag_ms = 1500
+t_c_init = 120.0
+t_c_min = 20.0
+a_floor = 1.0
+t_place = 5.0
+coh_min = 0.5

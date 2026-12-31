@@ -1,0 +1,14 @@
+# Turn detector 7 on the harvest executor, 15m markets, SHUFFLED-INCREMENT NULL
+families = ["15m"]
+qty = 1.0
+eps = 0.05
+fallback_s = 3.0
+budget = 2.0
+taper_s = 60.0
+endgame_s = 30.0
+lock_p = 0.985
+max_lag_ms = 1500
+c_flat = 0.3
+d_ref = 0.1
+null_shuffle = true
+null_seed = 7

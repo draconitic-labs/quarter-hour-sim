@@ -1,0 +1,15 @@
+# pure model maker, 5 contracts (capacity)
+families = ["15m"]
+band_s = 120
+stop_s = 3
+min_p = 0.985
+buffer = 0.01
+maker_buffer = 0.005
+w = 1.0
+maker = true
+taker = false
+max_px = 0.99
+improve = false
+requote = false
+exit_p = 0.95
+qty = 5.0

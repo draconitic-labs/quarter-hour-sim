@@ -1,0 +1,8 @@
+# baseline: adjacent-strike spreads vs the line through the outer neighbours, edge 0.03, 55 -> 5 min before close
+enter_from_s = 3300
+enter_to_s = 300
+edge = 0.03
+max_spread = 0.04
+w_lo = 0.03
+w_hi = 0.40
+qty = 1.0

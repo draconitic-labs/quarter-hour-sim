@@ -1,0 +1,16 @@
+# reversal, mid 0.40-0.60 only
+families = ["15m"]
+horizon = ["window"]
+sign = -1.0
+lookback_s = 900
+min_sigmas = 2.0
+taker = false
+enter_from_s = 840
+enter_to_s = 120
+open_delay_s = 10
+p_lo = 0.40
+p_hi = 0.60
+hold_s = 60
+cooldown_s = 120
+min_abs_ret = 0.0
+qty = 1.0

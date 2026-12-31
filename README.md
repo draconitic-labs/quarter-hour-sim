@@ -2,6 +2,8 @@
 
 A simulator for Kalshi's crypto markets. It replays recorded order books, or generates its own, lets a strategy trade into them with realistic delays, fees and queue position, and reports every fill and where it came from.
 
+It's part of [Quarter Hour](https://flintglade.com/quarter-hour/), a free set of software and recordings for these markets.
+
 It comes with 26 strategies for the 15-minute and hourly markets, 206 parameter files, and the recorder that collects the data.
 
 ## Try it
